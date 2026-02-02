@@ -118,7 +118,7 @@ nav a {
 }
 
 .hero-image {
-  background-color: #16a34a;
+  /* background-color: #16a34a; */
   height: 100%;
   padding: 2rem;
   flex-grow: 1;
